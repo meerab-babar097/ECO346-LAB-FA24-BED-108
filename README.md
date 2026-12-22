@@ -128,6 +128,6 @@ I correctly predicted that Kech/Turbat would remain at 0.0% and in class 1, and 
 
 Related concept: Survey weights and their influence on statistical estimates and classification.
 
-#Conclusion
+# Conclusion
 
 This lab exam demonstrates how map projections can affect the visual representation of geographic areas and how survey weights can influence district-level statistical estimates and map classifications. The analysis also highlights the importance of understanding data limitations, sample sizes, and geographical representation.
