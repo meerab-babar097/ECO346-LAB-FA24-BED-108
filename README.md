@@ -56,7 +56,9 @@ The scripts use the course-provided datasets and save the generated figures in t
 
 This question compares the Equal Earth and Robinson projections using 2023 World Bank personal remittance data.
 
-The Equal Earth projection (EPSG:8857) and Robinson projection (ESRI:54030) are compared using the same data, colour palette, and classification limits. Antarctica is excluded from the continental area calculations.
+The Equal Earth projection (EPSG:8857) is an equal-area projection, while Robinson (ESRI:54030) is a compromise projection that reduces overall distortion but does not preserve area exactly. Both maps use the same data, colour palette, and classification limits to make the comparison consistent. Antarctica is excluded from the continental area calculations.
+
+**Related Chapter 7 concept:** Section 7.3 – Projections and Coordinate Reference Systems.
 
 ### Figure
 
@@ -92,7 +94,9 @@ I correctly predicted that Africa's share would fall and Laos would appear small
 
 This question compares weighted and unweighted household remittance estimates across Pakistan's districts using PSLM 2019–20 data.
 
-Five Fisher–Jenks classes are used for each map. Both maps use the same colour palette and Albers Equal Area Conic projection. Unsurveyed areas are shown in grey, and districts with fewer than 50 surveyed households are highlighted.
+Five Fisher–Jenks classes are used for each map. Both maps use the same colour palette and Albers Equal Area Conic projection to ensure a consistent comparison. Unsurveyed areas are shown in grey, and districts with fewer than 50 surveyed households are highlighted. Comparing weighted and unweighted estimates helps show how survey weights affect the distribution of remittance estimates across districts.
+
+Related Chapter 7 concepts: Section 7.6 – Classification Schemes, and Section 7.7 – Rates, Counts, and Small Numbers.
 
 ### Figure
 
